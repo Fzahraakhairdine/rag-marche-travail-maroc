@@ -1,0 +1,7 @@
+.venv
+.venv_ragas
+.git
+tessdata
+__pycache__
+*.zip
+data/*_avant*

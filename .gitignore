@@ -24,3 +24,6 @@ nettoyer_code.py
 test_vision.py
 verif_*.html
 a_juger.txt
+
+.venv_ragas/
+ragas_data.json
