@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+pymupdf
+sentence-transformers
+rank-bm25
+langgraph
+ollama
+streamlit
+pillow
+pytesseract
+pandas
+matplotlib
+ipykernel

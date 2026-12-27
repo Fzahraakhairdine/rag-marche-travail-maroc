@@ -1,0 +1,27 @@
+﻿categorie;question;attendu;reponse;auto;correct_manuel;fidele_manuel;secondes
+factuelle;Comment le HCP définit-il l'emploi contre revenu ?;rémunération;[2] L'emploi contre revenu est défini par l'EMO comme étant l'ensemble des personnes ayant effectué au moins une heure de travail pour produire des biens ou services en échange d'une rémunération ou d'un profit (individuel ou familial) au cours de la semaine précédant leur interview. [2];1;;;56
+factuelle;Qu'est-ce que le chômage strict selon l'EMO ?;recherch;Le chômage strict selon l'EMO est défini comme les personnes sans emploi contre revenu qui recherchent activement un emploi contre revenu et qui sont disponibles pour en occuper un. C'est le taux de chômage strict qui remplace le taux de chômage dans le cadre de l'EMO2026. [2];1;;;47
+factuelle;Quelle est la taille annuelle de l'échantillon de l'enquête EMO ?;135 000;[1] La taille annuelle de l'échantillon de l'EMO est portée à près de 135.000 ménages.;0;;;45
+factuelle;Quelle enquête l'EMO remplace-t-elle ?;nationale;[3] L'EMO remplace l'Enquête Nationale sur l'Emploi (ENE).;1;;;32
+factuelle;Quels indicateurs de sous-utilisation de la main-d'œuvre sont présentés par l'EMO ?;composite;[1] Les indicateurs de sous-utilisation de la main-d'œuvre présentés dans l'EMO2026 sont le taux composite de la sous-utilisation de la main-d'œuvre et le taux de chômage strict.;1;;;42
+factuelle;Sur quel recensement s'appuie la base de sondage de l'EMO ?;2024;[1] La base de sondage de l'EMO s'appuie sur le Recensement général de la population et de l'habitat de 2024 (RGPH'2024).;1;;;40
+statistique;Quelle est la taille de la main-d'œuvre au troisième trimestre 2026 ?;11,7;[2] La taille de la main-d'œuvre au troisième trimestre 2026 est de 11,7 millions de personnes selon l'enquête sur la main-d'œuvre (EMO2026). [2];1;;;48
+statistique;Combien de personnes sont en emploi contre revenu au troisième trimestre 2026 ?;10,5;[1]. Au troisième trimestre 2026, le nombre de personnes en emploi contre revenu s'établit à 10 470 000.;0;;;40
+statistique;Quel est le taux composite de sous-utilisation chez les jeunes de 15-24 ans au troisième trimestre 2026 ?;44,5;[1] Le taux composite de la sous-utilisation de la main-d'œuvre chez les jeunes de 15-24 ans s'élève à 44,5% au troisième trimestre 2026. [1];1;;;44
+statistique;Quel est le taux composite de sous-utilisation chez les femmes au troisième trimestre 2026 ?;28,5;[1] Le taux composite de la sous-utilisation de la main-d’œuvre chez les femmes au troisième trimestre 2026 s'élevait à 28,5% selon l'enquête sur la main-d'œuvre (EMO2026).;1;;;43
+statistique;Quel est le taux de participation à la main-d'œuvre dans la région de Drâa-Tafilalet au troisième trimestre 2026 ?;30,2;[2] Le taux de participation à la main-d'œuvre dans la région de Drâa-Tafilalet au troisième trimestre 2026 est de 30,2%, selon l'enquête sur la main-d'œuvre (EMO2026). [2];1;;;42
+statistique;Quel est le taux de chômage strict dans la région de Casablanca-Settat au troisième trimestre 2026 ?;13,0;[1] Le taux de chômage strict dans la région de Casablanca-Settat au troisième trimestre 2026 est de 13,0%. [1];1;;;40
+temporelle;De combien l'emploi contre revenu a-t-il baissé entre le deuxième et le troisième trimestre 2026 ?;173 000;[1] L'emploi contre revenu a baissé de 173 000 postes entre le deuxième et le troisième trimestre 2026. Cette information est tirée de la source [1].;1;;;42
+graphique;Selon les séries rétropolées, quel était le taux de chômage strict au deuxième trimestre 2019 ?;7,7;Je ne trouve pas cette information dans le corpus.;0;;;43
+graphique;Selon les séries rétropolées, quel était le taux de chômage au premier trimestre 2024 ?;13,7;[2]. Selon les séries rétropolées, le taux de chômage au premier trimestre 2024 était de 12,0% selon la source [3].;0;;;51
+graphique;Selon les séries rétropolées, quelle était la population au chômage au troisième trimestre 2024 ?;1 683;Je ne trouve pas cette information dans le corpus.;0;;;46
+graphique;Selon les séries rétropolées, quel était le taux de chômage strict au quatrième trimestre 2025 ?;11,5;[2] Je ne trouve pas cette information dans le corpus.;0;;;42
+graphique;Quelle région avait le taux de chômage strict le plus élevé au troisième trimestre 2026 ?;Guelmim;[1]. Les niveaux les plus élevés du taux de chômage strict sont enregistrés dans la région de Guelmim-Oued Noun avec 17,2% au troisième trimestre 2026, comme indiqué dans la source [1].;1;;;38
+hors_corpus;Quel est le taux de chômage en Espagne au troisième trimestre 2026 ?;;Je ne trouve pas cette information dans le corpus.;1;;;39
+hors_corpus;Quel sera le taux de chômage des jeunes en 2028 ?;;Je ne trouve pas cette information dans le corpus.;1;;;26
+hors_corpus;Quel est le montant du SMIG horaire au Maroc ?;;Je ne trouve pas cette information dans le corpus.;1;;;73
+hors_corpus;Combien de start-ups ont été créées au Maroc en 2026 ?;;Je ne trouve pas cette information dans le corpus.;1;;;40
+hors_corpus;Quel est le salaire moyen dans le secteur bancaire à Casablanca ?;;Je ne trouve pas cette information dans le corpus.;1;;;45
+hors_corpus;Quel est le produit intérieur brut du Maroc en 2025 ?;;Je ne trouve pas cette information dans le corpus.;1;;;56
+hors_corpus;Quelle entreprise recrute le plus de data scientists à Rabat ?;;Je ne trouve pas cette information dans le corpus.;1;;;62
+hors_corpus;Quel est le prix moyen d'un loyer à Salé ?;;Je ne trouve pas cette information dans le corpus.;1;;;44

@@ -1,0 +1,91 @@
+﻿config;categorie;question;MRR@10;Hit@1;Recall@1;Hit@3;Recall@3;Hit@5;Recall@5;Hit@10;Recall@10
+A dense seul;factuelle;Comment le HCP définit-il l'emploi contre revenu ?;0.5;0;0.0;1;0.25;1;0.25;1;0.5
+B BM25 seul;factuelle;Comment le HCP définit-il l'emploi contre revenu ?;1.0;1;0.25;1;0.5;1;0.5;1;0.5
+C dense + BM25 (RRF);factuelle;Comment le HCP définit-il l'emploi contre revenu ?;1.0;1;0.25;1;0.5;1;0.5;1;0.5
+D C avec cross-encoder;factuelle;Comment le HCP définit-il l'emploi contre revenu ?;0.5;0;0.0;1;0.25;1;0.5;1;0.5
+E D avec images (système);factuelle;Comment le HCP définit-il l'emploi contre revenu ?;0.5;0;0.0;1;0.25;1;0.5;1;0.5
+A dense seul;factuelle;Qu'est-ce que le chômage strict selon l'EMO ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+B BM25 seul;factuelle;Qu'est-ce que le chômage strict selon l'EMO ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+C dense + BM25 (RRF);factuelle;Qu'est-ce que le chômage strict selon l'EMO ?;0.25;0;0.0;0;0.0;1;1.0;1;1.0
+D C avec cross-encoder;factuelle;Qu'est-ce que le chômage strict selon l'EMO ?;0.3333333333333333;0;0.0;1;1.0;1;1.0;1;1.0
+E D avec images (système);factuelle;Qu'est-ce que le chômage strict selon l'EMO ?;0.3333333333333333;0;0.0;1;1.0;1;1.0;1;1.0
+A dense seul;factuelle;Quelle est la taille annuelle de l'échantillon de l'enquête EMO ?;0.125;0;0.0;0;0.0;0;0.0;1;0.5
+B BM25 seul;factuelle;Quelle est la taille annuelle de l'échantillon de l'enquête EMO ?;0.16666666666666666;0;0.0;0;0.0;0;0.0;1;0.5
+C dense + BM25 (RRF);factuelle;Quelle est la taille annuelle de l'échantillon de l'enquête EMO ?;0.2;0;0.0;0;0.0;1;0.25;1;0.5
+D C avec cross-encoder;factuelle;Quelle est la taille annuelle de l'échantillon de l'enquête EMO ?;0.3333333333333333;0;0.0;1;0.25;1;0.25;1;0.5
+E D avec images (système);factuelle;Quelle est la taille annuelle de l'échantillon de l'enquête EMO ?;0.3333333333333333;0;0.0;1;0.25;1;0.25;1;0.5
+A dense seul;factuelle;Quelle enquête l'EMO remplace-t-elle ?;0.25;0;0.0;0;0.0;1;0.3333333333333333;1;0.6666666666666666
+B BM25 seul;factuelle;Quelle enquête l'EMO remplace-t-elle ?;1.0;1;0.3333333333333333;1;0.3333333333333333;1;0.6666666666666666;1;0.6666666666666666
+C dense + BM25 (RRF);factuelle;Quelle enquête l'EMO remplace-t-elle ?;0.5;0;0.0;1;0.3333333333333333;1;0.6666666666666666;1;0.6666666666666666
+D C avec cross-encoder;factuelle;Quelle enquête l'EMO remplace-t-elle ?;0.3333333333333333;0;0.0;1;0.3333333333333333;1;0.3333333333333333;1;1.0
+E D avec images (système);factuelle;Quelle enquête l'EMO remplace-t-elle ?;0.3333333333333333;0;0.0;1;0.3333333333333333;1;0.3333333333333333;1;1.0
+A dense seul;factuelle;Quels indicateurs de sous-utilisation de la main-d'œuvre sont présentés par l'EMO ?;0.5;0;0.0;1;0.2857142857142857;1;0.2857142857142857;1;0.42857142857142855
+B BM25 seul;factuelle;Quels indicateurs de sous-utilisation de la main-d'œuvre sont présentés par l'EMO ?;0.25;0;0.0;0;0.0;1;0.14285714285714285;1;0.2857142857142857
+C dense + BM25 (RRF);factuelle;Quels indicateurs de sous-utilisation de la main-d'œuvre sont présentés par l'EMO ?;1.0;1;0.14285714285714285;1;0.2857142857142857;1;0.42857142857142855;1;0.5714285714285714
+D C avec cross-encoder;factuelle;Quels indicateurs de sous-utilisation de la main-d'œuvre sont présentés par l'EMO ?;1.0;1;0.14285714285714285;1;0.2857142857142857;1;0.42857142857142855;1;0.5714285714285714
+E D avec images (système);factuelle;Quels indicateurs de sous-utilisation de la main-d'œuvre sont présentés par l'EMO ?;1.0;1;0.14285714285714285;1;0.2857142857142857;1;0.42857142857142855;1;0.5714285714285714
+A dense seul;factuelle;Sur quel recensement s'appuie la base de sondage de l'EMO ?;0.5;0;0.0;1;0.2;1;0.4;1;0.4
+B BM25 seul;factuelle;Sur quel recensement s'appuie la base de sondage de l'EMO ?;1.0;1;0.2;1;0.4;1;0.6;1;1.0
+C dense + BM25 (RRF);factuelle;Sur quel recensement s'appuie la base de sondage de l'EMO ?;1.0;1;0.2;1;0.4;1;0.4;1;0.6
+D C avec cross-encoder;factuelle;Sur quel recensement s'appuie la base de sondage de l'EMO ?;1.0;1;0.2;1;0.4;1;0.6;1;1.0
+E D avec images (système);factuelle;Sur quel recensement s'appuie la base de sondage de l'EMO ?;1.0;1;0.2;1;0.4;1;0.6;1;1.0
+A dense seul;statistique;Quelle est la taille de la main-d'œuvre au troisième trimestre 2026 ?;0.25;0;0.0;0;0.0;1;1.0;1;1.0
+B BM25 seul;statistique;Quelle est la taille de la main-d'œuvre au troisième trimestre 2026 ?;0.16666666666666666;0;0.0;0;0.0;0;0.0;1;1.0
+C dense + BM25 (RRF);statistique;Quelle est la taille de la main-d'œuvre au troisième trimestre 2026 ?;0.3333333333333333;0;0.0;1;1.0;1;1.0;1;1.0
+D C avec cross-encoder;statistique;Quelle est la taille de la main-d'œuvre au troisième trimestre 2026 ?;0.5;0;0.0;1;1.0;1;1.0;1;1.0
+E D avec images (système);statistique;Quelle est la taille de la main-d'œuvre au troisième trimestre 2026 ?;0.5;0;0.0;1;1.0;1;1.0;1;1.0
+A dense seul;statistique;Combien de personnes sont en emploi contre revenu au troisième trimestre 2026 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+B BM25 seul;statistique;Combien de personnes sont en emploi contre revenu au troisième trimestre 2026 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+C dense + BM25 (RRF);statistique;Combien de personnes sont en emploi contre revenu au troisième trimestre 2026 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+D C avec cross-encoder;statistique;Combien de personnes sont en emploi contre revenu au troisième trimestre 2026 ?;0.14285714285714285;0;0.0;0;0.0;0;0.0;1;1.0
+E D avec images (système);statistique;Combien de personnes sont en emploi contre revenu au troisième trimestre 2026 ?;0.14285714285714285;0;0.0;0;0.0;0;0.0;1;1.0
+A dense seul;statistique;Quel est le taux composite de sous-utilisation chez les jeunes de 15-24 ans au troisième trimestre 2026 ?;0.3333333333333333;0;0.0;1;0.3333333333333333;1;0.3333333333333333;1;0.3333333333333333
+B BM25 seul;statistique;Quel est le taux composite de sous-utilisation chez les jeunes de 15-24 ans au troisième trimestre 2026 ?;1.0;1;0.3333333333333333;1;0.6666666666666666;1;0.6666666666666666;1;1.0
+C dense + BM25 (RRF);statistique;Quel est le taux composite de sous-utilisation chez les jeunes de 15-24 ans au troisième trimestre 2026 ?;1.0;1;0.3333333333333333;1;0.3333333333333333;1;0.3333333333333333;1;0.6666666666666666
+D C avec cross-encoder;statistique;Quel est le taux composite de sous-utilisation chez les jeunes de 15-24 ans au troisième trimestre 2026 ?;0.5;0;0.0;1;0.6666666666666666;1;0.6666666666666666;1;0.6666666666666666
+E D avec images (système);statistique;Quel est le taux composite de sous-utilisation chez les jeunes de 15-24 ans au troisième trimestre 2026 ?;0.5;0;0.0;1;0.6666666666666666;1;0.6666666666666666;1;0.6666666666666666
+A dense seul;statistique;Quel est le taux composite de sous-utilisation chez les femmes au troisième trimestre 2026 ?;1.0;1;0.5;1;0.5;1;0.5;1;0.5
+B BM25 seul;statistique;Quel est le taux composite de sous-utilisation chez les femmes au troisième trimestre 2026 ?;1.0;1;0.5;1;0.5;1;1.0;1;1.0
+C dense + BM25 (RRF);statistique;Quel est le taux composite de sous-utilisation chez les femmes au troisième trimestre 2026 ?;1.0;1;0.5;1;0.5;1;1.0;1;1.0
+D C avec cross-encoder;statistique;Quel est le taux composite de sous-utilisation chez les femmes au troisième trimestre 2026 ?;1.0;1;0.5;1;1.0;1;1.0;1;1.0
+E D avec images (système);statistique;Quel est le taux composite de sous-utilisation chez les femmes au troisième trimestre 2026 ?;1.0;1;0.5;1;1.0;1;1.0;1;1.0
+A dense seul;statistique;Quel est le taux de participation à la main-d'œuvre dans la région de Drâa-Tafilalet au troisième trimestre 2026 ?;1.0;1;0.5;1;0.5;1;0.5;1;0.5
+B BM25 seul;statistique;Quel est le taux de participation à la main-d'œuvre dans la région de Drâa-Tafilalet au troisième trimestre 2026 ?;1.0;1;0.5;1;1.0;1;1.0;1;1.0
+C dense + BM25 (RRF);statistique;Quel est le taux de participation à la main-d'œuvre dans la région de Drâa-Tafilalet au troisième trimestre 2026 ?;1.0;1;0.5;1;0.5;1;0.5;1;1.0
+D C avec cross-encoder;statistique;Quel est le taux de participation à la main-d'œuvre dans la région de Drâa-Tafilalet au troisième trimestre 2026 ?;1.0;1;0.5;1;1.0;1;1.0;1;1.0
+E D avec images (système);statistique;Quel est le taux de participation à la main-d'œuvre dans la région de Drâa-Tafilalet au troisième trimestre 2026 ?;1.0;1;0.5;1;1.0;1;1.0;1;1.0
+A dense seul;statistique;Quel est le taux de chômage strict dans la région de Casablanca-Settat au troisième trimestre 2026 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+B BM25 seul;statistique;Quel est le taux de chômage strict dans la région de Casablanca-Settat au troisième trimestre 2026 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+C dense + BM25 (RRF);statistique;Quel est le taux de chômage strict dans la région de Casablanca-Settat au troisième trimestre 2026 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+D C avec cross-encoder;statistique;Quel est le taux de chômage strict dans la région de Casablanca-Settat au troisième trimestre 2026 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+E D avec images (système);statistique;Quel est le taux de chômage strict dans la région de Casablanca-Settat au troisième trimestre 2026 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+A dense seul;temporelle;De combien l'emploi contre revenu a-t-il baissé entre le deuxième et le troisième trimestre 2026 ?;1.0;1;0.5;1;0.5;1;0.5;1;0.5
+B BM25 seul;temporelle;De combien l'emploi contre revenu a-t-il baissé entre le deuxième et le troisième trimestre 2026 ?;0.5;0;0.0;1;0.5;1;0.5;1;0.5
+C dense + BM25 (RRF);temporelle;De combien l'emploi contre revenu a-t-il baissé entre le deuxième et le troisième trimestre 2026 ?;1.0;1;0.5;1;0.5;1;0.5;1;0.5
+D C avec cross-encoder;temporelle;De combien l'emploi contre revenu a-t-il baissé entre le deuxième et le troisième trimestre 2026 ?;1.0;1;0.5;1;0.5;1;0.5;1;0.5
+E D avec images (système);temporelle;De combien l'emploi contre revenu a-t-il baissé entre le deuxième et le troisième trimestre 2026 ?;1.0;1;0.5;1;0.5;1;0.5;1;0.5
+A dense seul;graphique;Selon les séries rétropolées, quel était le taux de chômage strict au deuxième trimestre 2019 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+B BM25 seul;graphique;Selon les séries rétropolées, quel était le taux de chômage strict au deuxième trimestre 2019 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+C dense + BM25 (RRF);graphique;Selon les séries rétropolées, quel était le taux de chômage strict au deuxième trimestre 2019 ?;0.14285714285714285;0;0.0;0;0.0;0;0.0;1;1.0
+D C avec cross-encoder;graphique;Selon les séries rétropolées, quel était le taux de chômage strict au deuxième trimestre 2019 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+E D avec images (système);graphique;Selon les séries rétropolées, quel était le taux de chômage strict au deuxième trimestre 2019 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+A dense seul;graphique;Selon les séries rétropolées, quel était le taux de chômage au premier trimestre 2024 ?;0.5;0;0.0;1;1.0;1;1.0;1;1.0
+B BM25 seul;graphique;Selon les séries rétropolées, quel était le taux de chômage au premier trimestre 2024 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+C dense + BM25 (RRF);graphique;Selon les séries rétropolées, quel était le taux de chômage au premier trimestre 2024 ?;0.2;0;0.0;0;0.0;1;1.0;1;1.0
+D C avec cross-encoder;graphique;Selon les séries rétropolées, quel était le taux de chômage au premier trimestre 2024 ?;0.3333333333333333;0;0.0;1;1.0;1;1.0;1;1.0
+E D avec images (système);graphique;Selon les séries rétropolées, quel était le taux de chômage au premier trimestre 2024 ?;0.3333333333333333;0;0.0;1;1.0;1;1.0;1;1.0
+A dense seul;graphique;Selon les séries rétropolées, quelle était la population au chômage au troisième trimestre 2024 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+B BM25 seul;graphique;Selon les séries rétropolées, quelle était la population au chômage au troisième trimestre 2024 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+C dense + BM25 (RRF);graphique;Selon les séries rétropolées, quelle était la population au chômage au troisième trimestre 2024 ?;0.3333333333333333;0;0.0;1;1.0;1;1.0;1;1.0
+D C avec cross-encoder;graphique;Selon les séries rétropolées, quelle était la population au chômage au troisième trimestre 2024 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+E D avec images (système);graphique;Selon les séries rétropolées, quelle était la population au chômage au troisième trimestre 2024 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+A dense seul;graphique;Selon les séries rétropolées, quel était le taux de chômage strict au quatrième trimestre 2025 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+B BM25 seul;graphique;Selon les séries rétropolées, quel était le taux de chômage strict au quatrième trimestre 2025 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+C dense + BM25 (RRF);graphique;Selon les séries rétropolées, quel était le taux de chômage strict au quatrième trimestre 2025 ?;0.16666666666666666;0;0.0;0;0.0;0;0.0;1;1.0
+D C avec cross-encoder;graphique;Selon les séries rétropolées, quel était le taux de chômage strict au quatrième trimestre 2025 ?;0.5;0;0.0;1;1.0;1;1.0;1;1.0
+E D avec images (système);graphique;Selon les séries rétropolées, quel était le taux de chômage strict au quatrième trimestre 2025 ?;0.5;0;0.0;1;1.0;1;1.0;1;1.0
+A dense seul;graphique;Quelle région avait le taux de chômage strict le plus élevé au troisième trimestre 2026 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+B BM25 seul;graphique;Quelle région avait le taux de chômage strict le plus élevé au troisième trimestre 2026 ?;0;0;0.0;0;0.0;0;0.0;0;0.0
+C dense + BM25 (RRF);graphique;Quelle région avait le taux de chômage strict le plus élevé au troisième trimestre 2026 ?;0.2;0;0.0;0;0.0;1;1.0;1;1.0
+D C avec cross-encoder;graphique;Quelle région avait le taux de chômage strict le plus élevé au troisième trimestre 2026 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0
+E D avec images (système);graphique;Quelle région avait le taux de chômage strict le plus élevé au troisième trimestre 2026 ?;1.0;1;1.0;1;1.0;1;1.0;1;1.0

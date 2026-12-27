@@ -1,0 +1,45 @@
+﻿categorie;question;attendu;doc;page
+factuelle;Comment le HCP définit-il l'emploi contre revenu ?;rémunération;249409|2897232|2872905|2928207;22|2|2|2
+factuelle;Qu'est-ce que le chômage strict selon l'EMO ?;recherch;2928207;2
+factuelle;Quelle est la taille annuelle de l'échantillon de l'enquête EMO ?;135 000;249409|247931|247931|2928207;3|3|4|2
+factuelle;Quelle enquête l'EMO remplace-t-elle ?;nationale;2897232|2872905|2928207;2|2|2
+factuelle;Quels indicateurs de sous-utilisation de la main-d'œuvre sont présentés par l'EMO ?;composite;249409|249409|2897232|2872905|2872905|247931|2928207;7|22|2|2|5|8|2
+factuelle;Sur quel recensement s'appuie la base de sondage de l'EMO ?;2024;249409|2897407|2897232|2872905|2928207;22|1|2|2|2
+statistique;Quelle est la taille de la main-d'œuvre au troisième trimestre 2026 ?;11,7;2928207;3
+statistique;Combien de personnes sont en emploi contre revenu au troisième trimestre 2026 ?;10,5;2928207;3
+statistique;Quel est le taux composite de sous-utilisation chez les jeunes de 15-24 ans au troisième trimestre 2026 ?;44,5;2928207|2928207|2928207;3|7|8
+statistique;Quel est le taux composite de sous-utilisation chez les femmes au troisième trimestre 2026 ?;28,5;2928207|2928207;3|7
+statistique;Quel est le taux de participation à la main-d'œuvre dans la région de Drâa-Tafilalet au troisième trimestre 2026 ?;30,2;2928207|2928207;3|10
+statistique;Quel est le taux de chômage strict dans la région de Casablanca-Settat au troisième trimestre 2026 ?;13,0;2928207;12
+statistique;Quel est le taux de chômage strict des diplômés de niveau avancé au troisième trimestre 2026 ?;;;
+statistique;Quel était le taux de chômage au niveau national en 2025 ?;;;
+temporelle;Quel était le taux de chômage en 2019 ?;;;
+temporelle;Quel était le taux de chômage en 2022 ?;;;
+temporelle;Quel était le taux de chômage en 2024 ?;;;
+temporelle;Comment le taux de chômage a-t-il évolué entre 2023 et 2024 ?;;;
+temporelle;Quel était le taux de chômage des jeunes de 15-24 ans en 2025 ?;;;
+temporelle;De combien l'emploi contre revenu a-t-il baissé entre le deuxième et le troisième trimestre 2026 ?;173 000;2928207|2928207;3|5
+temporelle;Quel est le taux de chômage strict au premier trimestre 2026 ?;;;
+tableau;Quel était le taux d'activité en milieu rural en 2025 ?;;;
+tableau;Quel était le taux de chômage des femmes en milieu urbain en 2024 ?;;;
+tableau;Quel était le taux de sous-emploi au niveau national en 2025 ?;;;
+tableau;Quel était le nombre de chômeurs en 2022 ?;;;
+tableau;Quel était le taux de chômage des diplômés en 2020 ?;;;
+tableau;Quel secteur employait le plus d'actifs en 2024 ?;;;
+graphique;Selon les séries rétropolées, quel était le taux de chômage strict au deuxième trimestre 2019 ?;7,7;248687;2
+graphique;Selon les séries rétropolées, quel était le taux de chômage au premier trimestre 2024 ?;13,7;248687;2
+graphique;Selon les séries rétropolées, quelle était la population au chômage au troisième trimestre 2024 ?;1 683;248687;5
+graphique;Selon les séries rétropolées, quel était le taux de chômage strict au quatrième trimestre 2025 ?;11,5;248687;2
+graphique;Quelle région avait le taux de chômage strict le plus élevé au troisième trimestre 2026 ?;Guelmim;2928207;12
+plusieurs_documents;Compare le taux de chômage strict entre le premier et le troisième trimestre 2026.;;;
+plusieurs_documents;Compare le taux de chômage entre 2020 et 2022.;;;
+plusieurs_documents;Comment le taux d'activité a-t-il évolué entre 2019 et 2024 ?;;;
+plusieurs_documents;Que disent les publications sur le lien entre formation et chômage des jeunes ?;;;
+hors_corpus;Quel est le taux de chômage en Espagne au troisième trimestre 2026 ?;;;
+hors_corpus;Quel sera le taux de chômage des jeunes en 2028 ?;;;
+hors_corpus;Quel est le montant du SMIG horaire au Maroc ?;;;
+hors_corpus;Combien de start-ups ont été créées au Maroc en 2026 ?;;;
+hors_corpus;Quel est le salaire moyen dans le secteur bancaire à Casablanca ?;;;
+hors_corpus;Quel est le produit intérieur brut du Maroc en 2025 ?;;;
+hors_corpus;Quelle entreprise recrute le plus de data scientists à Rabat ?;;;
+hors_corpus;Quel est le prix moyen d'un loyer à Salé ?;;;
