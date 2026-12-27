@@ -1,23 +1,25 @@
-# Assistant RAG multimodal : marché du travail au Maroc
+﻿# Assistant RAG : marché du travail au Maroc (sources HCP)
 
-## Lancement
-Installer Python 3.10+, Ollama, et PyTorch avec CUDA (voir pytorch.org), puis :
+Questions-réponses sur les publications du HCP, avec sources surlignées.
+PFA, 5e année IA & Science des Données, EMSI Rabat, 2026/2027.
 
-    pip install -r requirements.txt
-    ollama pul
-    l qwen2.5:7b
-    ollama pull qwen2.5vl:7b
-    python scrape.py
-    python ingest.py      # long : le modèle de vision lit les figures
-    python index.py
-    streamlit run app.py
-    python evaluer.py     # après avoir créé questions.csv
+## Architecture
+PyMuPDF et Tesseract, BGE-M3 + BM25 + CLIP, cross-encoder mmarco-mMiniLMv2,
+qwen2.5:3b (Ollama, CPU), LangGraph, Streamlit.
 
-## Planning sur 3 jours
-- Jour 1 : installation, collecte, ingestion (la laisser tourner), contrôle manuel des PDF et tableaux.
-- Jour 2 : tests du chatbot, corrections, 30 questions annotées (dont 8 hors corpus).
-- Jour 3 : évaluation, notebook, article, démonstration.
+## Lancement (Windows, Python 3.11)
+    python -m venv .venv
+    .\.venv\Scripts\python -m pip install -r requirements.txt
+    ollama pull qwen2.5:3b
+    .\.venv\Scripts\python -m streamlit run app.py
 
-## Limites à mentionner
-Tableaux parfois mal détectés, figures décrites par un modèle (chiffres à vérifier),
-surlignage au niveau du bloc (page entière pour les figures), détection ENE/EMO par mots-clés.
+Les données et l'index sont fournis. Les modèles d'embeddings sont téléchargés au premier lancement.
+
+## Résultats (26 questions)
+23 réponses correctes, dont 8 refus hors corpus sur 8. Citations correctes : 11 sur 18.
+Détails dans notebook_rag_hcp_final.ipynb.
+
+## Limites
+Application non agentique (version expérimentale : rag_agentique.py),
+images non lues par le modèle générateur, extraction des courbes imparfaite,
+tableaux non évalués.
